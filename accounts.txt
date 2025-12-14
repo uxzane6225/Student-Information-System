@@ -1,0 +1,11 @@
+Admin,123
+Mod,123
+Administrator,Password123
+Moderator,Password123
+Admin1,Pass1
+Admin2,Pass2
+Mod1,Pass1
+Mod2,Pass2
+SchoolAdmin,SA123
+UniversityAdmin,UA123
+Username,Password
