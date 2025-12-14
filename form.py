@@ -51,7 +51,7 @@ def main():
     window.geometry("400x400")
     window.resizable(False, False)
     window.config(bg="#D6C4C4")
-    icon = PhotoImage(file='5435129.png')
+    icon = PhotoImage(file='images/11284777.png')
     window.iconphoto(True,icon)
 
     #Title

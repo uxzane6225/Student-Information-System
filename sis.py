@@ -145,6 +145,7 @@ def main():
     window.title("Student Information System")
     window.geometry("1280x720")
     window.config(bg="#D6C4C4")
+    icon = PhotoImage(file='images/5435129.png')
 
     titleLabel = Label(window, text="Student Information System", font=("Arial", 20), bg="#D6C4C4")
     titleLabel.pack(pady=25)
