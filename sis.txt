@@ -1,0 +1,6 @@
+2022000013,Jack Robert,Juala,Llena,BSIT,2
+2024099971,Edmon,Villagen,Hernandez,BSIT,2
+2024100044,Nash Zhedrick,Argel,Verba,BSIT,2
+2024100360,Uriel Laurence,Melgarejo,Mendoza,BSIT,2
+2024100490,Ryne Jei,Macola,Pardian,BSIT,2
+2024100859,Ar-Jay,Servando,Esguerra,BSIT,2
